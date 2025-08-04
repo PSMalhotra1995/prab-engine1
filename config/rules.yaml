@@ -1,0 +1,15 @@
+triage_rules:
+  general:
+    include_neuro_obs: false
+    include_escalation_advice: false
+    include_re_referral_statements: false
+    only_one_mdt: true
+    avoid_if_statements: true
+    avoid_imaging_analysis_in_plan: true
+    prompt_missing_data: true
+    medication_filter:
+      - blood thinners
+      - antiepileptics
+      - steroids
+      - chemotherapy
+      - radiotherapy
